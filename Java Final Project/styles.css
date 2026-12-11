@@ -1,0 +1,152 @@
+
+
+/* Siddhanth Jadhav 12/09/2026 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to top
+    , #0d1523, #2e7ad7);
+    color: rgb(255, 228, 228);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Header styling */
+
+header {
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #acacac;
+    font-size: 17px;
+}
+
+/* Main content */
+
+main {
+    width: 90%;
+    max-width: 650px;
+}
+
+.container {
+    background-color: #152234;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px #ffffff50;
+}
+
+/* Quote display */
+
+.quote-box {
+    background-color: white;
+    color: #172b45;
+    padding: 30px;
+    margin: 25px 0;
+    min-height: 160px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#quote {
+    font-size: 23px;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+/* Button styling */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    background-color: #396afb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2949a8;
+}
+
+#reset {
+    background-color: #4b4f55;
+}
+
+#reset:hover {
+    background-color: #3d4757;
+}
+
+/* Quote counter */
+
+.counter {
+    margin-top: 25px;
+    color: #c5d3e8;
+}
+
+#count {
+    font-weight: bold;
+    color: white;
+}
+
+/* Footer styling */
+
+footer {
+    margin-top: 25px;
+    padding: 15px;
+    font-size: 14px;
+    color: #c5d3e8;
+}
+
+/* Responsive design for mobile devices */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    #quote {
+        font-size: 19px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
